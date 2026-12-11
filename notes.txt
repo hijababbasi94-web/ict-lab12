@@ -1,1 +1,2 @@
 Git is disturbuted version control system that tracks changed to files.
+Summary: I learned Git, branches, and pull requests.
